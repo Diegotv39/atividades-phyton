@@ -1,0 +1,6 @@
+nome=str("Roberto Carlos")
+idade=int(84)
+altura=float(1.68)
+cantor=bool(True)
+dancarino=bool(False)
+print("Quem é tu: mim ser", nome, "quantos anos você tem: sou novinho tenho", idade, "qual sua altura: sou gigante tenho ", altura,"tu canta meu fi: canto", cantor,"tu danca: isso é", dancarino, sep="-")

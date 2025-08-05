@@ -1,0 +1,58 @@
+norm = 0
+febril = 0
+febre = 0
+febrealt = 0
+somaN=0
+somafebril=0
+somafe=0
+somafealt=0
+medianorm=0
+mediafebril=0
+mediafe=0
+mediafealt=0
+mediatpm=0
+while True:
+    pes = int(input("Informe a quantidade de pessoas: "))
+    for x in range(pes):
+        temp = float(input("Informe a temperatura de cada pessoa: "))
+        if temp <= 37.2:
+            print("Temperatura está normal")
+            norm = norm+1
+            somaN = somaN+temp
+        elif temp >=37.3 and temp<=38:
+            print("Está em estado febril")
+            febril=febril+1
+            somafebril=somafebril+temp
+        elif temp >= 38.1 and temp<=39:
+            print("Está com febre")
+            febre=febre+1
+            somafe=somafe+temp
+        elif temp >= 39:
+            print("Está com febre alta")
+            febrealt=febrealt+1
+            somafealt=somafealt+temp
+    break
+if norm ==0:
+    medianorm==0
+else:
+    medianorm=somaN/norm
+if febril ==0:
+    mediafebril==0
+else:
+    mediafebril=somafebril/febril
+if febre ==0:
+    mediafe==0
+else:
+    mediafe=somafe/febre
+if febrealt==0:
+    mediafealt==0
+else:
+    mediafealt=somafealt/febrealt
+somaTT=somaN+somafebril+somafe+somafealt
+qntTTP=mediafe+mediafealt+mediafebril+medianorm
+mediatpm=somaTT/qntTTP
+print("A media de temperatura foi de {:.2f}".format(mediatpm))
+print("A media de temperatura normal foi de {:.2f}".format(medianorm))
+print("A media de temperatura febril foi de {:.2f}".format(mediafebril))
+print("A media de pessoas com febre é de {:.2f}".format(mediafe))
+print("A media de pessoas com febre alta é de {:.2f}".format(mediafealt))

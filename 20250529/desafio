@@ -1,0 +1,8 @@
+while True:
+    r = str(input("Qual o aviao mais rapido do mundo? ")).upper()
+    if r == "SR-71":
+        print('Voce acerto parabens, Seu doente mental por aviao!!!')
+        break
+    else:
+        print("ERROUUUUUUUUU!!, sem cultura, isso é conhecimento basico seu acefalo!!!!!, vai la tenta novamente. E TIRA ESSE DEDO DO CHATGPT :( )")
+    
